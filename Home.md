@@ -25,3 +25,7 @@ Singleton: Created once for the lifetime of the application.
 * Consider frequency of use vs. memory consumption
 
 Scoped: Created once per request.
+
+**A scoped service should not depend on a transient service**
+
+**A Singleton service should not depend on a transient service and scoped service**
