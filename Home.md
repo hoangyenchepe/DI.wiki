@@ -8,7 +8,7 @@ Learn by Steve Gordon course
 ![image](https://user-images.githubusercontent.com/22677953/170876650-4fd226b1-195c-46c8-8d2c-07e0c9aa34a3.png)
 
 ![image](https://user-images.githubusercontent.com/22677953/170875832-6fef20c7-5563-43ac-9e01-b088293ce715.png)
-![image](https://user-images.githubusercontent.com/22677953/170876612-7678d1e8-66fb-4967-a6c9-af3bb4b5635a.png)
+
 
 
 
